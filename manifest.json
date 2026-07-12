@@ -1,0 +1,21 @@
+{
+    "format_version": 2,
+    "header": {
+      "description": "Mine Unlimited ores without turing off achievements",
+      "name": "X-Ray Glow",
+      "uuid": "7b237fe7-8f78-4c2a-9ce4-77feeeaea7ae",
+      "version": [ 1, 8, 0],
+      "min_engine_version": [1,21,0]
+    },
+    "modules": [
+      {
+        "description": "Mine Unlimited ores without turing off achievements",
+        "type": "resources",
+        "uuid": "2d7e7446-6546-4049-8b44-ca8b7bb13d6b",
+        "version": [ 1, 0, 0]
+      }
+    ],
+    "metadata": {
+      "authors": ["aLmAhLaMy"]
+    }
+  }

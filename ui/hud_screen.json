@@ -1,0 +1,7 @@
+{
+    "namespace": "hud",
+
+    "vignette_renderer": {
+        "ignored": true
+    }
+}
